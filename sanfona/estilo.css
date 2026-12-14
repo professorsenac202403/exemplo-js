@@ -1,0 +1,36 @@
+*{
+    padding: 0;
+    margin:0;   
+    font-family: 'Trebuchet MS'
+}
+
+body{
+    background-color: #CCC;
+}
+
+.sanfona{
+    background-color: #FFF;
+    width: 600px;
+    padding: 2rem;
+}
+.sanfona h1{
+    margin-bottom: 20px;
+    background: #EEE;
+    padding: 10px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+}
+
+.conteudo-sanfona{
+    transition: height 0.5s;
+    height: 200px;
+    overflow: hidden;
+}
+
+.hidden{
+    /* display: none; */
+    height: 0;
+    
+}
+
