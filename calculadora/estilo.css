@@ -1,0 +1,56 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-color: #9fc6e7;
+}
+
+.content{
+    width: 400px;
+    margin: 25px auto;
+    padding: 1.5rem;
+    background-color: #FFF;
+}
+
+.linha{
+    margin-bottom: 16px;;
+}
+
+label{
+    display: block;
+}
+
+input, select{
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #CCC;
+    width: 100%;
+    font-size: 1.3rem
+}
+
+#resultado-box{
+    background-color: #053760;
+    border-radius: 20px;
+    padding: 1rem 8px 8px 8px
+}
+#resultado-box h1{
+    font-size: 1.5rem ;
+    color: #FFF;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+#resultado{
+    background-color: #FFF;
+    border-radius: 20px;
+    padding: 1rem;
+    
+    text-align: center;
+    font-size: 3rem
+}
