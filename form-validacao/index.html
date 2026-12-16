@@ -21,23 +21,44 @@
             form.addEventListener('submit', (ev) => {
                 ev.preventDefault()
                 
-                const inputText = document.querySelector('#nome')
+                const inputNome = document.querySelector('#nome')
                 const errorNome = document.querySelector('#erroNome')
                 errorNome.innerHTML = ""
-                inputText.style.border = "1px solid #CCC"
-                let nome = inputText.value
+                inputNome.style.border = "1px solid #CCC"
+                let nome = inputNome.value
+
+                const inputIdade = document.querySelector('#idade')
+                const errorIdade = document.querySelector('#erroIdade')
+                errorIdade.innerText = ""
+                inputIdade.style.border = "1px solid #CCC"
+                let idade = Number(inputIdade.value)
+                
+                const aceito = document.querySelector("#aceito")
+                const errorAceito = document.querySelector("#errorAceito")
+                errorAceito.innerText = ''
 
                 let valido = true
 
                 if( ! nome ){
                     errorNome.innerHTML += "Nome não pode ser vazio. <br>"
-                    inputText.style.border = '1px solid #F00' 
+                    inputNome.style.border = '1px solid #F00' 
                     valido = false
                 }
                 if(nome.length <= 3){
-                    inputText.style.border = '1px solid #F00' 
+                    inputNome.style.border = '1px solid #F00' 
                     errorNome.innerHTML += "Nome deve ter mais que 3 letras. <br>"
                     valido = false
+                }
+
+                if(idade <= 0 || idade > 120){
+                    valido = false
+                    errorIdade.innerText = 'A idade deve ser de 0 até 120'
+                    inputIdade.style.border = '1px solid #F00'
+                }
+
+                if( ! aceito.checked ){
+                    valido = false
+                    errorAceito.innerText += "deve aceitar os termos"
                 }
                 
                 if(valido){
@@ -63,6 +84,18 @@
             <label for="nome">Nome</label>
             <input type="text" id="nome" name="nome">
             <div id="erroNome"></div>
+        </div>
+
+        <div>
+            <label for="idade">Idade</label>
+            <input type="text" id="idade" name="idade">
+            <div id="erroIdade"></div>
+        </div>
+        
+        <div>
+            <input type="checkbox" name="aceito" id="aceito" value="S">
+            <label for="aceito">Li e aceito os termos de serviço</label>
+            <div id="errorAceito"></div>
         </div>
 
         <div>
