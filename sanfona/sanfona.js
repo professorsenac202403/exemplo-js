@@ -13,7 +13,6 @@ document.addEventListener('DOMContentLoaded', () => {
     h1.addEventListener('click', () => {
 
         aberto = !aberto
-
         if(aberto){
             //conteudo.style.display = 'none'
             conteudo.classList.remove('hidden')
